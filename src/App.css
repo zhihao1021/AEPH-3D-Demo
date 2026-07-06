@@ -383,3 +383,103 @@ html, body, #root {
   color: #555577;
   font-style: italic;
 }
+
+/* Mode tabs */
+.mode-tabs {
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+/* 2D viewport */
+.viewport2d {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #1a1a2e;
+}
+.viewport2d svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.viewport2d-legend {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  display: flex;
+  gap: 14px;
+  font-size: 11px;
+  color: #aaaacc;
+  background: rgba(18, 18, 26, 0.7);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.viewport2d-legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.viewport2d-legend .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* 2D panels */
+.field-hint {
+  font-size: 11px;
+  color: #7777aa;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #ccccee;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+.checkbox-row input[type='checkbox'] {
+  accent-color: #6666cc;
+  cursor: pointer;
+}
+.point-count-2d {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.field-warning {
+  font-size: 11px;
+  color: #ffab6b;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.coordinate-tabs {
+  display: flex;
+  gap: 4px;
+}
+.tab-btn {
+  padding: 5px 12px;
+  font-size: 12px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  color: #8888aa;
+  cursor: pointer;
+}
+.tab-btn.active {
+  background: #2a2a5a;
+  border-color: #5555aa;
+  color: #e0e0ff;
+}
+.tab-btn:hover {
+  color: #ccccee;
+}
+.coordinate-table td.pt-kind {
+  text-align: center;
+  color: #8888aa;
+  font-size: 11px;
+}
